@@ -1,0 +1,10 @@
+BK-Trees-Implementation-in-Cpp
+
+This project is a modern C++ rewrite of BKTree by Stephen Holiday (2011),
+http://stephenholiday.com, whose string distance was by Anders Sewerin
+Johansen. The original is licensed under the Apache License, Version 2.0:
+http://www.apache.org/licenses/LICENSE-2.0
+
+Changes from the original: C++17, no Boost dependency, index-based node
+storage, an unrestricted Damerau-Levenshtein distance, a new file format,
+error handling, and tests.
